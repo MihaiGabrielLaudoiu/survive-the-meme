@@ -1,0 +1,5 @@
+shots/
+*.zip
+__pycache__/
+.claude/
+.mcp.json
